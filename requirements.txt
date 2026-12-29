@@ -1,0 +1,5 @@
+anthropic
+pdfplumber
+pytesseract
+pdf2image
+openpyxl
